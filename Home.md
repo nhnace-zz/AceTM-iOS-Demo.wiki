@@ -6,7 +6,8 @@
 * [릴리스 노트](./03.릴리스-노트) 
 * [FAQ](./99.FAQ) 
 
-## AceCounter+ SDK 설치 정보
+## AceCounter+ SDK 사용 가능 환경
 * xcode 9.3 이상
 * swift 4.1/objective-c
+* 앱 스토어 등록 가능한 iOS App Project
 * Deployment Target 8.0 이상
