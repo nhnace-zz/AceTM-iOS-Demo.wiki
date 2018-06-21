@@ -5,7 +5,7 @@ AceCounter+ Android SDK는 모바일 앱(App) 이용자들의 행동 패턴과 �
 ## 서비스 구조  
 AceCounter+의 서비스 구조입니다. 웹브라우저 환경을 넘어서 모바일 앱 환경의 데이터 수집/분석을 제공합니다.
 <p align="center">
-<img src="./assets/introduce_01.png"/>
+<img src="./assets/introduce_struct.png"/>
 </p>
 
 ## 모바일 앱 분석이란?
@@ -14,7 +14,7 @@ AceCounter+의 서비스 구조입니다. 웹브라우저 환경을 넘어서 �
 모바일 앱에 대한 브랜드 가치 향상 및 다양한 마케팅 방안으로 활용하실 수 있습니다.  
 <br/>
 <p align="center">
-<img src="./assets/introduce_00.gif"/>
+<img src="./assets/introduce_what_analytics.gif"/>
 </p>   
 
 * 접속수 분석 : 모바일앱 사용자 활동에 대한 행동 이력을 분석합니다.
