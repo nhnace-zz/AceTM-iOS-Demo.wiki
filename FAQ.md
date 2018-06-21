@@ -41,5 +41,5 @@ Xcode의 Console 창에 오류 메세지가 없는지 확인합니다.
   * [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C#ace-ios-sdk%EB%8A%94-universal-build%EB%A1%9C-fat-file-%ED%98%95%ED%83%9C%EB%A1%9C-%EC%A0%9C%EA%B3%B5%EB%90%A9%EB%8B%88%EB%8B%A4) 참고바랍니다.
 * `run script`를 앱 타겟에 추가하지 않고 앱을 배포하거나 validate 검사를 하면 아래와 같은 오류가 발생합니다.
 <p align="center">
-<img src="./x86_64_error.png"/>
+<img src="./assets/x86_64_error.png"/>
 </p>
