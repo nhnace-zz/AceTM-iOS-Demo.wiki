@@ -23,7 +23,7 @@ Xcode의 Console 창에 오류 메세지가 없는지 확인합니다.
 
 ### 2단계 : 필수 정보 확인
 필수 설정 정보가 올바르게 입력 되었는지 확인합니다.
-1. [AceCounter+ 서비스 페이지](https://new.acecounter.com/common/front)에 접속합니다. 
+1. [AceCounter+ 서비스 페이지](https://new.acecounter.com/common/front)에 접속합니다.
 2. 사이트에 로그인 후 `서비스 관리`로 이동합니다.
 3. `분석스크립트 > 분석스크립트`에 이동합니다.
 4. 리스트를 활성화 하여 `AceCounter SID`를 확인 한 후 SDK에 잘못 입력되지 않았나 확인합니다.
@@ -32,12 +32,14 @@ Xcode의 Console 창에 오류 메세지가 없는지 확인합니다.
 
 ### 3단계 : 페이지뷰(PageView) 수집 코드 확인
 기능이 정상적으로 동작하려면 페이지뷰가 수집이 되어야 합니다.  
-[설치가이드](https://github.com/nhnace/AceTM-iOS-Demo/wiki/%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참조하여 누락된 사항이 있는지 점검해봅니다.
+[설치가이드](./%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참조하여 누락된 사항이 있는지 점검해봅니다.
 
 <br>
 
 ## Q : SDK를 설치하고 앱 배포 또는 validate 검사시 x86_64, i386 오류가 납니다.
 * ACE iOS SDK는 앱 배포 또는 아이폰에 빌드시 추가작업이 필요합니다.
-  * [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](https://github.com/nhnace/AceTM-iOS-Demo/wiki/%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C#ace-ios-sdk%EB%8A%94-universal-build%EB%A1%9C-fat-file-%ED%98%95%ED%83%9C%EB%A1%9C-%EC%A0%9C%EA%B3%B5%EB%90%A9%EB%8B%88%EB%8B%A4) 참고바랍니다.
+  * [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C#ace-ios-sdk%EB%8A%94-universal-build%EB%A1%9C-fat-file-%ED%98%95%ED%83%9C%EB%A1%9C-%EC%A0%9C%EA%B3%B5%EB%90%A9%EB%8B%88%EB%8B%A4) 참고바랍니다.
 * `run script`를 앱 타겟에 추가하지 않고 앱을 배포하거나 validate 검사를 하면 아래와 같은 오류가 발생합니다.
-![validation_error](https://user-images.githubusercontent.com/35685510/41715498-9d7dfd30-758e-11e8-9714-b39ce586b73c.png)
+<p align="center">
+<img src="./x86_64_error.png"/>
+</p>
