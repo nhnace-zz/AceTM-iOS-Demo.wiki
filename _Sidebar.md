@@ -9,3 +9,4 @@
   * [1.5 deeplink, push 관련](https://github.com/nhnace/AceTM-iOS-Demo/wiki/1.5-API-%EA%B0%80%EC%9D%B4%EB%93%9C(deeplink,-push-%EA%B4%80%EB%A0%A8))
   * [1.6 커머스 관련](https://github.com/nhnace/AceTM-iOS-Demo/wiki/1.6-API-%EA%B0%80%EC%9D%B4%EB%93%9C(%EC%BB%A4%EB%A8%B8%EC%8A%A4-%EA%B4%80%EB%A0%A8))
   * [1.7 검색 관련](https://github.com/nhnace/AceTM-iOS-Demo/wiki/1.7-API-%EA%B0%80%EC%9D%B4%EB%93%9C(%EA%B2%80%EC%83%89-%EA%B4%80%EB%A0%A8))
+* [FAQ](https://github.com/nhnace/AceTM-iOS-Demo/wiki/FAQ)
