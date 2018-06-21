@@ -11,7 +11,7 @@
     * bitcode 미포함 버전이 필요하신 고객사의 경우 고객문의를 통해 요청해주시면, 내부 검토 후 제공될 수 있습니다.
   * SDK는 universal 빌드로 fat file로 제공됩니다.
     * 앱 배포시 x86_64, i386 아키텍처를 제거하는 run script를 사용해야합니다.
-    * xx가이드에 확인바랍니다.
+    * [ACE iOS SDK는 Universal Build로 fat file 형태로 제공됩니다.](./%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C#ace-ios-sdk%EB%8A%94-universal-build%EB%A1%9C-fat-file-%ED%98%95%ED%83%9C%EB%A1%9C-%EC%A0%9C%EA%B3%B5%EB%90%A9%EB%8B%88%EB%8B%A4)
 
 ## AceCounter+ SDK 사용 가능 환경
 * xcode 9.3 이상
